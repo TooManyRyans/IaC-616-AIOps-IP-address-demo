@@ -5,7 +5,7 @@ variable "aws_region" {
 variable "enable_rate_limit" {
   description = "Set to false for anti-pattern (unrestricted IP), true for good pattern (IP rate-limiting)"
   type        = bool
-  default     = true
+  default     = false
 }
 
 variable "rate_limit_threshold" {
